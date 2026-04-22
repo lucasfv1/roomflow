@@ -72,3 +72,24 @@ section {
     width: auto;
     margin: 0 auto; /* centraliza horizontalmente */
 }
+
+.tech-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.25s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.tech-icon {
+  height: 50px;
+  object-fit: contain;
+
+  /* ajuda a disfarçar fundo branco do PNG */
+  mix-blend-mode: multiply;
+}
